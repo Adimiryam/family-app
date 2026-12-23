@@ -1,13 +1,13 @@
 {
-  "lastUpdate": "2026-12-23T01:47:52.456Z",
-  "totalAccumulated": 5,
+  "lastUpdate": "2026-12-23T07:55:22.144Z",
+  "totalAccumulated": 4,
   "dataRange": {
-    "oldest": "2026-11-23T05:34:34.000Z",
+    "oldest": "2026-11-30T15:23:05.000Z",
     "newest": "2026-12-22T03:45:23.000Z"
   },
   "counts": {
-    "today": 2,
+    "today": 0,
     "twoDays": 2,
-    "all": 5
+    "all": 4
   }
 }
